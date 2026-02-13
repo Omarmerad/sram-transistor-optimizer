@@ -1,0 +1,34 @@
+{
+  "SPICE1": {
+    "description": "Level-1 Shichman-Hodges MOS model",
+    "parameters": {
+      "VTH0": 0.7,
+      "KP_NMOS": 0.00011,
+      "KP_PMOS": 4.4e-05,
+      "LAMBDA": 0.04,
+      "TOX": 5e-08,
+      "model_complexity_factor": 1.0
+    }
+  },
+  "SPICE3": {
+    "description": "BSIM3v3 short-channel MOS model",
+    "parameters": {
+      "VTH0": 0.7,
+      "K1": 0.53,
+      "K2": -0.0186,
+      "MOBMOD": 1,
+      "NFACTOR": 1.5,
+      "TOX": 5e-08,
+      "model_complexity_factor": 1.65
+    }
+  },
+  "technology": {
+    "node": "2 um",
+    "VDD": 5.0,
+    "temperature_range_C": [
+      -50,
+      125
+    ],
+    "C_load_pF": 1.0
+  }
+}
